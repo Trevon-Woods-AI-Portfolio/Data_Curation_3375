@@ -1,0 +1,6 @@
+rule,affected_cells,affected_rows
+trim whitespace,683788,48842
+question mark to null,6465,3620
+remove trailing test label period,16281,16281
+drop person records,0,0
+impute or synthesize,0,0

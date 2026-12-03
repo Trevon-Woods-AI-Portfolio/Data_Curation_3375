@@ -1,0 +1,16 @@
+field,missing,source_question_mark,trimmed_cells,distinct_nonmissing,min_numeric,max_numeric
+age,0,0,0,74,17.0,90.0
+workclass,2799,2799,48842,8,,
+fnlwgt,0,0,48842,28523,12285.0,1490400.0
+education,0,0,48842,16,,
+education_num,0,0,48842,16,1.0,16.0
+marital_status,0,0,48842,7,,
+occupation,2809,2809,48842,14,,
+relationship,0,0,48842,6,,
+race,0,0,48842,5,,
+sex,0,0,48842,2,,
+capital_gain,0,0,48842,123,0.0,99999.0
+capital_loss,0,0,48842,99,0.0,4356.0
+hours_per_week,0,0,48842,96,1.0,99.0
+native_country,857,857,48842,41,,
+income,0,0,48842,2,,

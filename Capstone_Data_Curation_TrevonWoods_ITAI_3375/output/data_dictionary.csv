@@ -1,0 +1,34 @@
+field,type,origin,description,blank_means
+record_id,string,curation metadata,Stable source file and one-based physical line; not a person identifier,not expected
+source_file,string,curation metadata,Original filename,not expected
+source_line,integer,curation metadata,One-based physical line in original file,not expected
+split,string,curation metadata,Original train or test partition,not expected
+source_sha256,string,curation metadata,SHA-256 of the exact original file,not expected
+source_url,string,curation metadata,Original repository landing page,not expected
+age,integer,source,Recorded age in years,unknown source value
+workclass,string,source,Recorded employer or employment arrangement,unknown source value
+fnlwgt,integer,source,Final survey weight; not a person ID,unknown source value
+education,string,source,Recorded education category,unknown source value
+education_num,integer,source,"Ordered education code, 1 to 16; not literal school years",unknown source value
+marital_status,string,source,Recorded marital category,unknown source value
+occupation,string,source,Broad recorded job category,unknown source value
+relationship,string,source,Recorded household relationship category,unknown source value
+race,string,source,Original historical race category,unknown source value
+sex,string,source,Original recorded Female or Male category; not a full account of gender identity,unknown source value
+capital_gain,integer,source,Recorded capital gains amount,unknown source value
+capital_loss,integer,source,Recorded capital losses amount,unknown source value
+hours_per_week,integer,source,Recorded weekly working hours,unknown source value
+native_country,string,source,Original recorded country category,unknown source value
+income,string,source,Historical income class: <=50K or >50K,unknown source value
+missing_fields,string,curation metadata,Pipe-separated names of unknown source fields; blank means none,no missing fields
+missing_flag,boolean,curation metadata,At least one original field unknown,not expected
+invalid_numeric_flag,boolean,curation metadata,Original numeric token could not be parsed as integer,not expected
+invalid_category_flag,boolean,curation metadata,Observed nonmissing category outside source vocabulary,not expected
+range_error_flag,boolean,curation metadata,Numeric value outside screening range,not expected
+education_conflict_flag,boolean,curation metadata,Education text and ordinal code inconsistent,not expected
+missing_income_flag,boolean,curation metadata,Income label missing,not expected
+exact_match_flag,boolean,curation metadata,Member of group matching all 15 normalized original fields,not expected
+feature_label_conflict_flag,boolean,curation metadata,Member of group matching 14 inputs but with multiple income labels,not expected
+cross_split_feature_match_flag,boolean,curation metadata,14-input match across official partitions; blank means not evaluated,not evaluated
+review_status,string,curation metadata,"Automated screening status, not human approval",not expected
+is_synthetic,boolean,curation metadata,False for every released source record,not expected

@@ -1,0 +1,11 @@
+SOURCE ATTRIBUTION AND CHANGE NOTICE
+
+Becker, Barry and Kohavi, Ronny. (1996). Adult [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5XW20
+Repository: https://archive.ics.uci.edu/dataset/2/adult
+License: Creative Commons Attribution 4.0 International (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/
+
+Original files: adult.data (recovered unchanged from earlier pilot) and adult.test (supplied December 2, 2026). Both match published third-party reference hashes.
+
+Modifications in release 2.0: trim whitespace; normalize question marks to empty/null; convert documented numeric fields to integers; remove terminal periods from test income labels; preserve original train/test partitions; add source and quality metadata; publish group and field audits. No person records or source attributes were removed, imputed or synthesized.
+
+Historical academic research is the recommended project scope, not a new restriction on the upstream license. Privacy and sector-specific laws may separately constrain uses.

@@ -1,0 +1,1 @@
+AI was used for all written documents to edit and prune what was written to ensure that the concepts within flow and mistakes were caught. Tables throughout the documents were also created using AI but with information produced by my own tests and results.

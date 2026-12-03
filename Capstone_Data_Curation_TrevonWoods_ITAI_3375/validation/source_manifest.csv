@@ -1,0 +1,3 @@
+source_file,split,sha256,bytes,records_parsed,expected_records,source_url
+adult.data,train,5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d,3974305,32561,32561,https://archive.ics.uci.edu/dataset/2/adult
+adult.test,test,a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05,2003153,16281,16281,https://archive.ics.uci.edu/dataset/2/adult
